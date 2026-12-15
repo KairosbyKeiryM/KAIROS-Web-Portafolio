@@ -36,3 +36,17 @@ fitT();if(document.fonts)document.fonts.ready.then(fitT);addEventListener('resiz
 
 $$('.flip').forEach(f=>{f.addEventListener('click',()=>f.classList.toggle('on'));f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f.classList.toggle('on')}})});
 const stg=$('.stg');if(stg){new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){stg.classList.add('go');o.disconnect()}}),{threshold:.2}).observe(stg)}
+
+/* zoom de transición: Qué es KAIROS → Público objetivo */
+(()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const o=document.querySelector('[data-zout] > .two'),i=document.querySelector('[data-zin] > .two'),so=document.querySelector('[data-zout]'),si=document.querySelector('[data-zin]');if(!o||!i)return;const cl=v=>Math.max(0,Math.min(1,v));let t=0;
+function tick(){t=0;const vh=innerHeight;
+const a=so.getBoundingClientRect();
+const po=cl(-a.top/(Math.min(a.height,vh)*.8));/* 0 → 1 mientras la sección sale */
+o.style.transform='scale('+(1+po*.3).toFixed(3)+')';o.style.opacity=Math.max(0,1-po*1.1).toFixed(3);
+const b=si.getBoundingClientRect();const pi=cl((vh-b.top)/(vh*.9));/* 0 → 1 mientras la sección entra */
+i.style.transform='scale('+(.82+pi*.18).toFixed(3)+')';i.style.opacity=(.15+pi*.85).toFixed(3)}
+const req=()=>{if(!t)t=requestAnimationFrame(tick)};addEventListener('scroll',req,{passive:true});addEventListener('resize',req);tick()})();
+
+/* galería de proyectos con filtro */
+(()=>{const g=$('#pgal');if(!g)return;const chips=$$('.chip');function setF(f){chips.forEach(c=>c.classList.toggle('on',c.dataset.f===f));$$('.pc',g).forEach(c=>{c.hidden=!(f==='todos'||c.dataset.cat.split(' ').includes(f))})}
+chips.forEach(c=>c.onclick=()=>setF(c.dataset.f));$$('.menu a[data-f]').forEach(a=>a.addEventListener('click',()=>setF(a.dataset.f)))})();

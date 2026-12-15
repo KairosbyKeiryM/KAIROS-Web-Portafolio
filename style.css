@@ -43,7 +43,7 @@ a{color:inherit}
 @keyframes spin{to{transform:rotate(360deg)}}
 .two{display:grid;grid-template-columns:.9fr 1.1fr;gap:5vw;align-items:center;min-height:68svh}
 .me{aspect-ratio:4/5;border-radius:999px 999px 28px 28px;overflow:hidden;width:100%;max-width:440px}.me img{width:100%;height:100%;object-fit:cover;object-position:50% 16%;display:block}
-.me.s1 img{object-position:50% 22%}.me.m2{border-radius:28px 28px 28px 120px;max-width:380px}.me.m2 img{object-position:50% 36%}
+.me.pa1 img{object-position:50% 22%}.me.m2{border-radius:28px 28px 28px 120px;max-width:380px}.me.m2 img{object-position:50% 36%}
 .kw{display:inline-block;height:.95em;width:calc(.95em*var(--ar));background:var(--wm) center/contain no-repeat;vertical-align:-.12em}.view[data-t=dark] .kw,.dd .kw{background-image:var(--wml)}.giant .kw{height:.92em;width:calc(.92em*var(--ar));vertical-align:-.1em}
 .me.rv{opacity:1;transform:none}.me.rv img{clip-path:inset(100% 0 0 0);transition:clip-path 1.3s cubic-bezier(.2,.7,.2,1)}
 .me.rv.in img{clip-path:inset(0)}
@@ -179,9 +179,7 @@ p,li,summary,figcaption{text-wrap:pretty}h1,h2,h3,.small,.this,.clead{text-wrap:
 .it{position:absolute;inset:0;pointer-events:none}.it>*{pointer-events:auto}
 .ic{position:absolute}.i1{left:8%;top:17.2%;width:12.2%}.i2{left:72.6%;top:1.2%;width:11.8%}.i3{left:75%;top:32.2%;width:10.6%}
 .flip{position:absolute}.f1{left:2.7%;top:35.9%;width:26.2%;height:18.6%}.f2{left:67.1%;top:16.7%;width:21.4%;height:12.6%}.f3{left:70.8%;top:44.9%;width:23.6%;height:16%}
-.scr{position:absolute;height:1.6%}
-.scr.s1{left:9.9%;top:54.2%;width:9.9%;height:3.4%}
-.scr.s3{left:75.4%;top:60.9%;width:13.6%;height:3%}
+.scr{position:absolute;height:1.6%}.s1{left:9.9%;top:54.2%;width:9.9%;height:3.4%}.s3{left:75.4%;top:60.9%;width:13.6%;height:3%}
 .pk{position:absolute;left:66.8%;top:29.6%;width:21.6%;height:5%;display:grid;place-items:center}
 .bl{position:absolute;left:73.4%;top:63.6%;width:22%}
 .a1{left:23%;top:54.2%;width:9.9%;height:7.4%}.a2{left:55.8%;top:19%;width:11.4%;height:18.4%}.a3{left:62.2%;top:47.8%;width:8.6%;height:10.2%}
@@ -194,6 +192,18 @@ p,li,summary,figcaption{text-wrap:pretty}h1,h2,h3,.small,.this,.clead{text-wrap:
 }
 @media(prefers-reduced-motion:reduce){.stp.in img{animation:none}.ic .gl,.ic .sp path,.scr path,.arr .ln{stroke-dashoffset:0}.arr .hd{opacity:1}}
 
-.gal.pages.pairs{columns:auto}@media(min-width:760px){.gal.pages.pairs{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.gal.pages.pairs figure{margin:0}.gal.pages.pairs figure:first-child{grid-column:1/-1}}
+.gal.pages.pairs{columns:auto}@media(min-width:760px){.gal.pages.pairs{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.gal.pages.pairs figure{margin:0}.gal.pages.pairs.odd>:first-child{grid-column:1/-1}}
 
 .pg{width:100%;background-repeat:no-repeat;border-radius:18px;background-color:#fff}.pgl{border-radius:14px;max-width:100%}
+
+.gal.pages.pairs.odd>:first-child{grid-column:auto}@media(min-width:760px){.gal.pages.pairs.odd>:first-child{grid-column:1/-1}}
+.pg{margin:0}@media(min-width:760px){.gal.pages.pairs{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;columns:auto}}
+.dd li.all a{display:inline-block;background:var(--fuc,#DE59AC);color:#fff;border-radius:999px;padding:8px 16px;font-weight:700}
+
+.qk{font-size:clamp(44px,8.4vw,150px);line-height:.92;text-wrap:balance;margin:0}.qk>span{display:inline-block}
+.pt .cat{display:block;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:11px;opacity:.75;margin-top:3px}
+.zs{overflow-x:clip}.zs>.two,.zs>.spark{will-change:transform,opacity;transform-origin:50% 50%}
+@media(prefers-reduced-motion:reduce){.zs>.two{transform:none!important;opacity:1!important}}
+
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}.chip{font:700 14px/1 inherit;font-family:inherit;border:1.5px solid var(--fuc,#DE59AC);color:inherit;background:transparent;border-radius:999px;padding:11px 18px;cursor:pointer;transition:background .25s,color .25s}.chip:hover,.chip.on{background:var(--fuc,#DE59AC);color:#fff}
+#proyectos .pc[hidden]{display:none}
