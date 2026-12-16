@@ -211,3 +211,5 @@ p,li,summary,figcaption{text-wrap:pretty}h1,h2,h3,.small,.this,.clead{text-wrap:
 #sobre-mi .stats b{color:var(--fuc,#DE59AC)}
 
 #sobre-mi .stats b{color:var(--fuc,#DE59AC)}
+
+.qk.mask{padding:.14em 0 .12em;margin:-.14em 0 -.12em}
