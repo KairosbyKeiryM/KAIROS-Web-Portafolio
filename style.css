@@ -249,3 +249,6 @@ p,li,summary,figcaption{text-wrap:pretty}h1,h2,h3,.small,.this,.clead{text-wrap:
 .rv .btn+.btn{margin-left:8px}
 .pv div[style*="margin-top:50px"]{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
 .pv div[style*="margin-top:50px"] .btn{margin:0}
+.thead{justify-content:space-between}
+.thead .btn{margin-left:auto;background:var(--deep,#27044F);color:var(--lil,#D8D1EA);border-color:var(--deep,#27044F)}
+.thead .btn:hover{background:#3a0b6e;color:var(--lil,#D8D1EA)}
