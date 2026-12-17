@@ -252,3 +252,5 @@ p,li,summary,figcaption{text-wrap:pretty}h1,h2,h3,.small,.this,.clead{text-wrap:
 .thead{justify-content:space-between}
 .thead .btn{margin-left:auto;background:var(--deep,#27044F);color:var(--lil,#D8D1EA);border-color:var(--deep,#27044F)}
 .thead .btn:hover{background:#3a0b6e;color:var(--lil,#D8D1EA)}
+.pv [data-flipbook]{background:var(--deep,#27044F);color:#D8D1EA;border-color:var(--deep,#27044F)}
+.pv [data-flipbook]:hover{background:#3a0b6e;color:#D8D1EA}
