@@ -274,3 +274,7 @@ p,li,summary,figcaption{text-wrap:pretty}h1,h2,h3,.small,.this,.clead{text-wrap:
 .jr figure{flex:none!important;aspect-ratio:3/4!important}
 .jr:last-child figure:last-child{grid-column:1/-1;aspect-ratio:3/2!important}
 }
+/* lista de piezas gráficas en 2 columnas */
+.bl{display:grid;grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:1.6cqw;row-gap:.2cqw}
+@media(min-width:900px){.bl{left:68%;width:29.5%;font-size:1.1cqw}.bl li{align-items:flex-start;gap:.6cqw}.bs{margin-top:.25cqw}}
+@media(max-width:899px){.bl{grid-template-rows:none;grid-auto-flow:row;grid-template-columns:1fr 1fr;column-gap:14px;font-size:14px}}
