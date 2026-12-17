@@ -256,3 +256,21 @@ p,li,summary,figcaption{text-wrap:pretty}h1,h2,h3,.small,.this,.clead{text-wrap:
 .pv [data-flipbook]:hover{background:#3a0b6e;color:#D8D1EA}
 #playhouse-manual .thead h1{line-height:1.02}
 #empaques .thead h1{line-height:1.02}
+/* álbumes uniformes: todas las filas terminan alineadas */
+.gal.uni3,.gal.uni4{columns:auto;display:grid;gap:14px}
+.gal.uni3{grid-template-columns:repeat(3,1fr)}.gal.uni4{grid-template-columns:repeat(4,1fr)}
+.gal.uni3 figure,.gal.uni4 figure{margin:0}
+.gal.uni3 figure{aspect-ratio:2/3}.gal.uni4 figure{aspect-ratio:3/4}
+.gal.uni3 img,.gal.uni4 img{height:100%;object-fit:cover}
+.gal.jr-wrap{columns:auto;display:flex;flex-direction:column;gap:14px}
+.jr{display:flex;gap:14px;align-items:stretch}
+.jr figure{margin:0;min-width:0}.jr img{width:100%;height:100%;object-fit:cover}
+.gal.pages.pairs figure img{aspect-ratio:4/5;object-fit:cover;height:auto;width:100%}
+@media(max-width:860px){
+.gal.uni3,.gal.uni4{grid-template-columns:repeat(2,1fr);gap:10px}
+.gal.uni3 figure,.gal.uni4 figure{aspect-ratio:3/4}
+.gal.uni3 figure:last-child{grid-column:1/-1;aspect-ratio:4/3}
+.gal.jr-wrap{gap:10px}.jr{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.jr figure{flex:none!important;aspect-ratio:3/4!important}
+.jr:last-child figure:last-child{grid-column:1/-1;aspect-ratio:3/2!important}
+}
