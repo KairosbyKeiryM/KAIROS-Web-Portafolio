@@ -244,3 +244,8 @@ p,li,summary,figcaption{text-wrap:pretty}h1,h2,h3,.small,.this,.clead{text-wrap:
 @media(max-width:860px){.gal.uni{grid-template-columns:repeat(2,1fr);gap:10px}}
 .ctp{max-width:none}
 .ctp{max-width:25em;text-wrap:balance}
+
+.thead{display:flex;align-items:center;flex-wrap:wrap;gap:14px 28px}.thead h1{margin:0}.thead .btn{flex:none}
+.rv .btn+.btn{margin-left:8px}
+.pv div[style*="margin-top:50px"]{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.pv div[style*="margin-top:50px"] .btn{margin:0}
